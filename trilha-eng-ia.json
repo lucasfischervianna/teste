@@ -1,0 +1,1923 @@
+{
+ "format": "track.v1",
+ "track": {
+  "name": "Engenharia de Software/IA",
+  "color": "#a34dff",
+  "weekly_goal_min": null,
+  "description": "Python, matemática, redes neurais, ML, LLMs e portfólio (trilha fechada em 28/12/2026).",
+  "stages": [
+   {
+    "title": "Etapa 1 · Fundação",
+    "courses": [
+     {
+      "name": "Git e GitHub",
+      "modules": [
+       {
+        "title": "Git básico: commit, branch, merge e desfazer erros",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "GitHub: repositório, README e portfólio",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Python · Mundo 1: Fundamentos (Guanabara)",
+      "modules": [
+       {
+        "title": "Aula #01 · Seja um programador",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 29,
+          "video_min": 29
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula #02 · Para que serve o Python?",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 22,
+          "video_min": 22
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula #03 · Instalando o Python3 e o IDLE",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 18,
+          "video_min": 18
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula #04 · Primeiros comandos em Python",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 28,
+          "video_min": 28
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula #05 · Instalando o PyCharm e o QPython3",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 32,
+          "video_min": 32
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "O PyCharm mudou: como praticar Python no PC, celular e tablet",
+          "kind": "video",
+          "planned_min": 18,
+          "video_min": 18
+         },
+         {
+          "title": "Exercícios #001–#002 (2, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 137,
+          "video_min": 17,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #06 · Tipos primitivos e saída de dados",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 30,
+          "video_min": 30
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #003–#004 (2, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 134,
+          "video_min": 14,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #07 · Operadores aritméticos",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 40,
+          "video_min": 40
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #005–#015 (11, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 739,
+          "video_min": 79,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #08 · Utilizando módulos",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 33,
+          "video_min": 33
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #016–#021 (6, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 403,
+          "video_min": 43,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #09 · Manipulando texto",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 47,
+          "video_min": 47
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #022–#027 (6, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 408,
+          "video_min": 48,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #10 · Condições (parte 1)",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 35,
+          "video_min": 35
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #028–#035 (8, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 548,
+          "video_min": 68,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #11 · Cores no terminal",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 31,
+          "video_min": 31
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       }
+      ],
+      "source": "youtube:PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6"
+     }
+    ]
+   },
+   {
+    "title": "Etapa 2 · Python + Matemática",
+    "courses": [
+     {
+      "name": "Python · Mundo 2: Estruturas de Controle (Guanabara)",
+      "modules": [
+       {
+        "title": "Aula #12 · Condições aninhadas",
+        "items": [
+         {
+          "title": "Dicas e regras do Mundo 2",
+          "kind": "video",
+          "planned_min": 18,
+          "video_min": 18
+         },
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 30,
+          "video_min": 30
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #036–#045 (10, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 718,
+          "video_min": 118,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #13 · Estrutura de repetição for",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 35,
+          "video_min": 35
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #046–#056 (11, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 765,
+          "video_min": 105,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #14 · Estrutura de repetição while",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 38,
+          "video_min": 38
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #057–#065 (9, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 642,
+          "video_min": 102,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #15 · Interrompendo repetições while",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 42,
+          "video_min": 42
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #066–#071 (6, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 437,
+          "video_min": 77,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       }
+      ],
+      "source": "youtube:PLHz_AreHm4dk_nZHmxxf_J0WRAqy5Czye"
+     },
+     {
+      "name": "Matemática · Funções (FME vol. 1)",
+      "modules": [
+       {
+        "title": "Conceito de função: domínio, imagem e gráfico",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Função afim e função quadrática",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Função composta e função inversa",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Matemática · Exponencial e logaritmo (FME vol. 2)",
+      "modules": [
+       {
+        "title": "Potências e função exponencial (o número e)",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Logaritmo: definição, propriedades e função logarítmica",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Matemática · Derivadas (FME vol. 8)",
+      "modules": [
+       {
+        "title": "Limites (ideia intuitiva) e continuidade",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Definição de derivada e interpretação geométrica",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Regras de derivação",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Regra da cadeia",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Máximos e mínimos",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Python · Mundo 3: Estruturas Compostas (Guanabara)",
+      "modules": [
+       {
+        "title": "Aula #16 · Tuplas",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 54,
+          "video_min": 54
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #072–#077 (6, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 423,
+          "video_min": 63,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #17 · Listas (parte 1)",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 40,
+          "video_min": 40
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #078–#083 (6, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 430,
+          "video_min": 70,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #18 · Listas (parte 2)",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 39,
+          "video_min": 39
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #084–#089 (6, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 442,
+          "video_min": 82,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #19 · Dicionários",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 45,
+          "video_min": 45
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #090–#095 (6, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 447,
+          "video_min": 87,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #20 · Funções (parte 1)",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 52,
+          "video_min": 52
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #096–#100 (5, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 355,
+          "video_min": 55,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #21 · Funções (parte 2)",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 50,
+          "video_min": 50
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #101–#106 (6, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 417,
+          "video_min": 57,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #22 · Módulos e pacotes",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 38,
+          "video_min": 38
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #107–#112 (5, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 359,
+          "video_min": 59,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       },
+       {
+        "title": "Aula #23 · Tratamento de erros e exceções",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 38,
+          "video_min": 38
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         },
+         {
+          "title": "Exercícios #113–#114 (2, resolver antes de ver a resolução)",
+          "kind": "exercise",
+          "planned_min": 143,
+          "video_min": 23,
+          "notes": "1h por exercício resolvido + vídeos das resoluções"
+         }
+        ]
+       }
+      ],
+      "source": "youtube:PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH"
+     },
+     {
+      "name": "Matemática · Derivada parcial e gradiente (Stewart vol. 2)",
+      "modules": [
+       {
+        "title": "Funções de várias variáveis e derivadas parciais",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Regra da cadeia com várias variáveis",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Vetor gradiente e derivada direcional",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Matemática · Álgebra linear (Anton & Rorres)",
+      "modules": [
+       {
+        "title": "Matrizes: tipos, soma, escalar e transposta",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Multiplicação de matrizes",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Vetores em Rⁿ: norma, produto escalar e distância",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Matemática · Probabilidade e estatística (Bussab & Morettin)",
+      "modules": [
+       {
+        "title": "Média, variância e desvio padrão",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Probabilidade: eventos, condicional e independência",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Variáveis aleatórias discretas e valor esperado",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Variáveis aleatórias contínuas e distribuição normal",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Etapa 3 · Redes neurais",
+    "courses": [
+     {
+      "name": "NumPy básico",
+      "modules": [
+       {
+        "title": "NumPy: the absolute basics for beginners",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 180
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 120
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Livro ponte · Make Your Own Neural Network (Tariq Rashid)",
+      "modules": [
+       {
+        "title": "Leitura corrida",
+        "items": [
+         {
+          "title": "Ler o livro inteiro, programando junto",
+          "kind": "reading",
+          "planned_min": 600
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Redes Neurais (UNIVESP)",
+      "modules": [
+       {
+        "title": "Aula 02",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 21,
+          "done": true,
+          "notes": "já assistido; duração estimada"
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 03 · Aprendizagem em redes neurais e seus principais paradigmas",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 23,
+          "video_min": 23
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 04 · Principais arquiteturas de redes neurais",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 14,
+          "video_min": 14
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 05 · Preparação dos dados para treinamento",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 21,
+          "video_min": 21
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 06 · Primeiros modelos: Perceptron e Adaline",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 21,
+          "video_min": 21
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 07 · A arquitetura da rede Multilayer Perceptron",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 19,
+          "video_min": 19
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 08 · Fundamentos e derivação do algoritmo de retropropagação",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 20,
+          "video_min": 20
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 09 · Exemplos práticos de implementação e aplicação de redes MLP",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 23,
+          "video_min": 23
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 10 · Configuração dos hiperparâmetros de uma rede MLP",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 24,
+          "video_min": 24
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 11 · Métodos otimizados para treinamento das redes MLP e regularização",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 21,
+          "video_min": 21
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 12 · Ilustração da otimização da topologia de uma rede MLP",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 19,
+          "video_min": 19
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 13 · A arquitetura da rede RBF e seu treinamento",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 18,
+          "video_min": 18
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 14 · O aprendizado competitivo e a rede SOM",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 21,
+          "video_min": 21
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 15 · Rede SOM aplicada ao problema de agrupamento",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 20,
+          "video_min": 20
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 16 · Máquinas baseadas em energia: a rede de Hopfield",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 23,
+          "video_min": 23
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 17 · A máquina de Boltzmann",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 21,
+          "video_min": 21
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 18 · A máquina restrita de Boltzmann (RBM)",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 18,
+          "video_min": 18
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 19 · Redes recorrentes e o algoritmo de retropropagação através do tempo",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 22,
+          "video_min": 22
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 20 · Redes recorrentes com memória de longo prazo",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 22,
+          "video_min": 22
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       },
+       {
+        "title": "Aula 21 · Predição em séries temporais usando redes recorrentes",
+        "items": [
+         {
+          "title": "Vídeo da aula",
+          "kind": "video",
+          "planned_min": 16,
+          "video_min": 16
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 240
+         },
+         {
+          "title": "Revisão",
+          "kind": "review",
+          "planned_min": 60
+         }
+        ]
+       }
+      ],
+      "source": "youtube:UNIVESP Redes Neurais"
+     }
+    ]
+   },
+   {
+    "title": "Etapa 4 · Dados e ML clássico",
+    "courses": [
+     {
+      "name": "Dados: pandas e SQL",
+      "modules": [
+       {
+        "title": "pandas básico: DataFrame, ler CSV/Excel, filtrar e selecionar",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "pandas avançado: groupby, merge e limpeza",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Visualização: matplotlib e seaborn",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "SQL básico: SELECT, WHERE, ORDER BY",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "SQL intermediário: JOIN, GROUP BY e subconsultas",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "ML clássico (Géron, Mãos à Obra, parte 1)",
+      "modules": [
+       {
+        "title": "O fluxo de ML: treino/teste, overfitting e pipeline",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Regressão linear e logística",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Árvores de decisão e random forest",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Gradient boosting: XGBoost e LightGBM",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Métricas: acurácia, precisão, recall, F1, ROC, MAE e RMSE",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Validação cruzada e ajuste de hiperparâmetros",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "k-means e PCA",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Etapa 5 · LLMs por dentro",
+    "courses": [
+     {
+      "name": "Softmax e entropia cruzada (StatQuest)",
+      "modules": [
+       {
+        "title": "Softmax e entropia cruzada",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Neural Networks: Zero to Hero (Karpathy)",
+      "modules": [
+       {
+        "title": "Aula 01 · micrograd: redes neurais e retropropagação",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 146,
+          "video_min": 146
+         },
+         {
+          "title": "Exercícios e revisão",
+          "kind": "exercise",
+          "planned_min": 240
+         }
+        ]
+       },
+       {
+        "title": "Aula 02 · makemore: modelagem de linguagem",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 118,
+          "video_min": 118
+         },
+         {
+          "title": "Exercícios e revisão",
+          "kind": "exercise",
+          "planned_min": 240
+         }
+        ]
+       },
+       {
+        "title": "Aula 03 · makemore parte 2: MLP",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 76,
+          "video_min": 76
+         },
+         {
+          "title": "Exercícios e revisão",
+          "kind": "exercise",
+          "planned_min": 240
+         }
+        ]
+       },
+       {
+        "title": "Aula 04 · makemore parte 3: ativações, gradientes e BatchNorm",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 116,
+          "video_min": 116
+         },
+         {
+          "title": "Exercícios e revisão",
+          "kind": "exercise",
+          "planned_min": 240
+         }
+        ]
+       },
+       {
+        "title": "Aula 05 · makemore parte 4: Backprop Ninja",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 115,
+          "video_min": 115
+         },
+         {
+          "title": "Exercícios e revisão",
+          "kind": "exercise",
+          "planned_min": 240
+         }
+        ]
+       },
+       {
+        "title": "Aula 06 · makemore parte 5: WaveNet",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 56,
+          "video_min": 56
+         },
+         {
+          "title": "Exercícios e revisão",
+          "kind": "exercise",
+          "planned_min": 240
+         }
+        ]
+       },
+       {
+        "title": "Aula 07 · Construindo um GPT do zero",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 116,
+          "video_min": 116
+         },
+         {
+          "title": "Exercícios e revisão",
+          "kind": "exercise",
+          "planned_min": 240
+         }
+        ]
+       },
+       {
+        "title": "Aula 08 · State of GPT (palestra)",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 43,
+          "video_min": 43
+         },
+         {
+          "title": "Revisão das aulas 1 a 7",
+          "kind": "review",
+          "planned_min": 240
+         }
+        ]
+       },
+       {
+        "title": "Aula 09 · Construindo o tokenizador do GPT",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 134,
+          "video_min": 134
+         },
+         {
+          "title": "Exercícios e revisão",
+          "kind": "exercise",
+          "planned_min": 240
+         }
+        ]
+       },
+       {
+        "title": "Aula 10 · Reproduzindo o GPT-2 (124M)",
+        "items": [
+         {
+          "title": "Vídeo da aula (programar junto)",
+          "kind": "video",
+          "planned_min": 241,
+          "video_min": 241
+         },
+         {
+          "title": "Exercícios e revisão",
+          "kind": "exercise",
+          "planned_min": 240
+         }
+        ]
+       }
+      ],
+      "source": "youtube:PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ"
+     }
+    ]
+   },
+   {
+    "title": "Etapa 6 · Produção",
+    "courses": [
+     {
+      "name": "Colocar modelo no ar",
+      "modules": [
+       {
+        "title": "APIs com FastAPI",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Docker",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Deploy na nuvem",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "LLMs na prática",
+      "modules": [
+       {
+        "title": "Embeddings e busca vetorial",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "RAG",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Avaliação de agentes (evals)",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       },
+       {
+        "title": "Fine-tuning com Hugging Face (LoRA)",
+        "items": [
+         {
+          "title": "Teoria",
+          "kind": "theory",
+          "planned_min": 300
+         },
+         {
+          "title": "Exercícios",
+          "kind": "exercise",
+          "planned_min": 180
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Etapa 7 · Portfólio",
+    "courses": [
+     {
+      "name": "Projetos de portfólio",
+      "modules": [
+       {
+        "title": "ML ponta a ponta: dados → modelo → API no ar",
+        "items": [
+         {
+          "title": "ML ponta a ponta: dados → modelo → API no ar",
+          "kind": "project",
+          "planned_min": 1200
+         }
+        ]
+       },
+       {
+        "title": "Agente com RAG e avaliação",
+        "items": [
+         {
+          "title": "Agente com RAG e avaliação",
+          "kind": "project",
+          "planned_min": 1200
+         }
+        ]
+       },
+       {
+        "title": "Reescrever eu mesmo uma parte da MIA ou da EMMA",
+        "items": [
+         {
+          "title": "Reescrever eu mesmo uma parte da MIA ou da EMMA",
+          "kind": "project",
+          "planned_min": 1200
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
